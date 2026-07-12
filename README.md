@@ -9,4 +9,4 @@ This is the first repository that we will use for HW this semester.
 #Your last 100 commands should go into this file
 5) then add history.txt to your repo, commit, and push your changes
 6) Verify on GitHub that your history.txt file push was successful.
-7) You are done!    
+7) You are done! Add history.txt to the HW01 assignment on Canvas.   
